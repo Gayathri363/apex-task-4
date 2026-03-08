@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Products</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="todo.html">To-Do</a>
+<a href="products.html">Products</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section>
+
+<select id="filter" onchange="filterProducts()">
+<option value="all">All</option>
+<option value="electronics">Electronics</option>
+<option value="clothes">Clothes</option>
+</select>
+
+<select id="sort" onchange="sortProducts()">
+<option value="default">Sort</option>
+<option value="low">Low Price</option>
+<option value="high">High Price</option>
+</select>
+
+<div id="products"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

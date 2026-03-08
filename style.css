@@ -1,0 +1,147 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+header{
+background:#2c7a7b;
+color:white;
+width:100%;
+padding:20px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+background:white;
+padding:30px;
+margin:30px;
+border-radius:10px;
+width:60%;
+box-shadow:0 0 10px lightgray;
+}
+
+.project-box{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.project{
+background:#eee;
+padding:15px;
+width:200px;
+border-radius:8px;
+}
+
+button{
+padding:8px 15px;
+background:#2c7a7b;
+color:white;
+border:none;
+cursor:pointer;
+margin-top:10px;
+}
+
+input, textarea, select{
+padding:8px;
+margin:5px;
+width:200px;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:#eee;
+margin:5px auto;
+padding:8px;
+width:220px;
+display:flex;
+justify-content:space-between;
+border-radius:5px;
+}
+
+#products{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.product{
+background:#eee;
+padding:15px;
+width:150px;
+border-radius:8px;
+}
+
+/* CONTACT PAGE */
+
+.contact-box{
+margin-top:40px;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:40px;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.contact-info{
+width:220px;
+text-align:left;
+}
+
+.contact-info h2{
+margin-bottom:20px;
+}
+
+.contact-info p{
+margin:10px 0;
+}
+
+.contact-info i{
+margin-right:8px;
+color:#2c7a7b;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:12px;
+width:260px;
+}
+
+input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:6px;
+outline:none;
+}
+
+input:focus, textarea:focus{
+border-color:#2c7a7b;
+}
+
+.map{
+margin-top:30px;
+border-radius:10px;
+overflow:hidden;
+}
